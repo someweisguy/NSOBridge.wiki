@@ -1,1 +1,1 @@
-Welcome to the NSOBridge wiki!
+Welcome to the NSOBridge wiki! An alpha version is coming soon!
