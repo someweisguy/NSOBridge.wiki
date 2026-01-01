@@ -11,7 +11,7 @@ A Bout is the primary model with which users interact. Each Bout has at least tw
 The primary responsibility of a Bout is to perform state management. As such, a Bout can be thought of as a state-machine. A Bout can be in one of several states.
 
 * `stopped` the Bout is not running. This occurs before the first Jam begins, during halftime, or after the final period before the Bout is final.
-* `lineup` the Bout is running but there is no running Jam nor Timeout.
+* `lineup` the Bout is running but there is no running Jam nor Timeout. The period Clock may or may not be running.
 * `jam` there is a Jam in progress.
 * `timeout` there is a Timeout in progress.
 * `final` the Bout is complete and the score has been finalized.
