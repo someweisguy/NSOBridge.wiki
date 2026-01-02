@@ -19,3 +19,15 @@ The primary responsibility of a Bout is to perform state management. As such, a 
 When a Bout is created its default state is `stopped`. To begin a Bout, the API `/bout/beginPeriod` is provided. Inversely, ending a period can be done with `/bout/endPeriod`. A Jam may be started and stopped with `/bout/startJam` and `/bout/stopJam`. A Timeout may be started and stopped with `/bout/startTimeout` and `/bout/stopTimeout`.
 
 Calling `/bout/endPeriod` again after ending the final period will finalize the Bout. Alternatively, calling `/bout/beginPeriod` will begin an overtime period.
+
+### Jams
+
+TODO
+
+### Timeouts
+
+TODO
+
+### Series
+
+TODO
