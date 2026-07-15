@@ -1,8 +1,6 @@
-Welcome to the NSO Bridge wiki!
+Welcome to the NSO Bridge wiki. More documentation is coming soon!
 
-
-More documentation is coming soon!
-
+**Would you like to contribute to this project?** If you are interested in contributing and would like to expedite the creation of a contribution guide, please create a discussion on this project!
 
 ## Planned Features and To-Dos
 
