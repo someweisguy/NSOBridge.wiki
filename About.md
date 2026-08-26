@@ -1,12 +1,36 @@
-# Quick-start Guide
+# The Scoreboard
 
-## For Skaters
+The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games. The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
 
-More information coming soon!
+## Lead Jammer, Lost Lead, and Star Passes
 
-## For NSOs
+An icon is displayed above a the team's jam score. Depending on the state of the jammer, one of three icons may be shown. If the jammer has been declared lead, a filled-in star is visible. If the jammer has lost lead eligibility, but may or may not have been declared the lead jammer, a star outline with a strikethrough is displayed instead. If the jammer has legally completed a star pass, the letters **SP** are shown.
 
-More information coming soon!
+TODO: add pictures
+
+## Initial Passes
+
+During the jammer's initial pass, the team's jam score is displayed as a dash instead of 0. This can be useful to determine whether or not the jammer has completed their initial pass. When the jammer has not yet completed their initial pass, a dash is displayed.
+
+TODO: add pictures
+
+## Jammer Names
+
+NSO Bridge does not currently support lineups so jammer names are not currently displayed under their team score like they are in CRG. Still, to ensure that NSO Bridge feels as similar to CRG as possible the word "Lead" is displayed under the appropriate team when their jammer has been assessed lead jammer status. When the jammer has earned lead jammer status, their name is underlined - it does not flash red as in CRG.
+
+TODO: add pictures
+
+## Jam Ending Display
+
+When a jam has ended, its jam timer is replaced with the reason that jam was ended, if that reason is known. The following reasons may be displayed:
+
+- **Called** is shown when the lead jammer has deliberately ended the jam.
+- **Time** is displayed when the jam timer has completely elapsed.
+- **Injury** is displayed when the jam ended early due to an injury on the track. 
+- A dash is shown if it is not known why the jam ended.
+
+TODO: add pictures
+
 
 # Contributing
 
