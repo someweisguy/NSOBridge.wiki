@@ -1,6 +1,10 @@
 # The Scoreboard
 
-The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games. The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
+The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games.
+
+TODO: add a picture of the entire scoreboard
+
+The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
 
 ## Lead Jammer, Lost Lead, and Star Passes
 
