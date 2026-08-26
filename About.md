@@ -8,9 +8,9 @@ More information coming soon!
 
 More information coming soon!
 
-### Would you like to contribute to this project? 
+# Contributing
 
-If you are interested in contributing and would like to expedite the creation of a contribution guide, please create a discussion on this project!
+A priority of this project is to include a comprehensive developer guide so that anyone may contribute to its success. If you are interested in contributing and would like to expedite the creation of a developer guide, please create an issue on this repository! 
 
 ## Planned Features and To-Dos
 
