@@ -1,4 +1,12 @@
-Welcome to the NSO Bridge wiki. More documentation is coming soon!
+# Quick-start Guide
+
+## For Skaters
+
+More information coming soon!
+
+## For NSOs
+
+More information coming soon!
 
 ### Would you like to contribute to this project? 
 
