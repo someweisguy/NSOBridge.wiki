@@ -20,17 +20,17 @@ An icon is displayed above a the team's jam score. Depending on the state of the
 
 <table align="center" width="full">
   <tr>
-    <td>
+    <td valign="top">
       <img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0" width="full">
       <br>
       The lead jammer is indicated with a filled in star.
     </td>
-    <td>
+    <td valign="top">
       <img src="https://github.com/user-attachments/assets/f451d160-b0df-49b8-a9b0-7e5f5b60ed9a" width="full">
       <br>
       This jammer has lost lead eligibility.
     </td>
-    <td>
+    <td valign="top">
       <img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca" width="full">
       <br>
       The jammer has legally completed a star pass.
