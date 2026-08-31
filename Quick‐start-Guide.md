@@ -2,7 +2,13 @@
 
 The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games.
 
-![A screenshot of the entire scoreboard.](https://github.com/user-attachments/assets/12a776e4-c6d6-4f46-aad9-6f65f0656d4b)
+<table>
+  <tr>
+    <td>
+      ![A screenshot of the entire scoreboard.](https://github.com/user-attachments/assets/12a776e4-c6d6-4f46-aad9-6f65f0656d4b)
+    </td>
+  </tr>
+</table>
 
 The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
 
@@ -42,8 +48,15 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 - **Injury** is displayed when the jam ended early due to an injury on the track. 
 - A dash is shown if it is not known why the jam ended.
 
-<img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="50%" />
-This jam has been called by the lead jammer.
+<table>
+  <tr>
+    <td>
+      <img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="75%" />
+      <br>
+      This jam has been called by the lead jammer.
+    </td>
+  </tr>
+</table>
 
 # Operating the Scoreboard
 
