@@ -53,7 +53,9 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 <table>
   <tr>
     <td>
-      <img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="75%" />
+      <div>
+        <img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="75%" />
+      </div>
       <br>
       This jam has been called by the lead jammer.
     </td>
