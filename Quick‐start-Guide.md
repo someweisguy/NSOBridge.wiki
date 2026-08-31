@@ -1,8 +1,14 @@
+<style>
+  table, th, td {
+    border: none !important;
+  }
+</style>
+
 # The Scoreboard
 
 The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games.
 
-TODO: add a picture of the entire scoreboard
+![A screenshot of the entire scoreboard.](https://github.com/user-attachments/assets/12a776e4-c6d6-4f46-aad9-6f65f0656d4b)
 
 The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
 
@@ -10,7 +16,13 @@ The primary differences in the scoreboard display between NSO Bridge and CRG are
 
 An icon is displayed above a the team's jam score. Depending on the state of the jammer, one of three icons may be shown. If the jammer has been declared lead, a filled-in star is visible. If the jammer has lost lead eligibility, but may or may not have been declared the lead jammer, a star outline with a strikethrough is displayed instead. If the jammer has legally completed a star pass, the letters **SP** are shown.
 
-TODO: add pictures
+<table align="center" width="full">
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0" width="full"><br>Lead</td>
+    <td><img src="https://github.com/user-attachments/assets/f451d160-b0df-49b8-a9b0-7e5f5b60ed9a" width="full"><br>Lost</td>
+    <td><img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca" width="full"><br>Star Pass</td>
+  </tr>
+</table>
 
 ## Initial Passes
 
