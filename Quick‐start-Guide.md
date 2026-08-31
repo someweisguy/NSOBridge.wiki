@@ -5,7 +5,7 @@ The NSO Bridge scoreboard is designed to look very similar to the scoreboard dis
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/12a776e4-c6d6-4f46-aad9-6f65f0656d4b>
+      <img src="https://github.com/user-attachments/assets/12a776e4-c6d6-4f46-aad9-6f65f0656d4b">
       <br>
       A screenshot of the entire scoreboard.
     </td>
