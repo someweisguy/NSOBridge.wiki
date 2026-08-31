@@ -22,13 +22,16 @@ An icon is displayed above a the team's jam score. Depending on the state of the
 
 During the jammer's initial pass, the team's jam score is displayed as a dash instead of 0. This can be useful to determine whether or not the jammer has completed their initial pass. When the jammer has not yet completed their initial pass, a dash is displayed.
 
-TODO: add pictures
-
 ## Jammer Names
 
 NSO Bridge does not currently support lineups so jammer names are not currently displayed under their team score like they are in CRG. Still, to ensure that NSO Bridge feels as similar to CRG as possible the word "Lead" is displayed under the appropriate team when their jammer has been assessed lead jammer status. When the jammer has earned lead jammer status, their name is underlined - it does not flash red as in CRG.
 
-TODO: add pictures
+<table align="center" width="full">
+  <tr>
+    <td valign="top" width="50%"><img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0"><br>The lead jammer is underlined. Also note that since the initial pass has been completed, the jam score is displayed as zero.</td>
+    <td valign="top" width="50%"><img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca"><br>The initial pass has not been completed so the jam score is a dash.</td>
+  </tr>
+</table>
 
 ## Jam Ending Display
 
@@ -39,7 +42,8 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 - **Injury** is displayed when the jam ended early due to an injury on the track. 
 - A dash is shown if it is not known why the jam ended.
 
-TODO: add pictures
+<img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" />
+This jam has been called by the lead jammer.
 
 
 # Contributing
