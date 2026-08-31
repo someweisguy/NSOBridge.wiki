@@ -1,9 +1,3 @@
-<style>
-  table, th, td {
-    border: none !important;
-  }
-</style>
-
 # The Scoreboard
 
 The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games.
