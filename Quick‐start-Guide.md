@@ -20,9 +20,21 @@ An icon is displayed above a the team's jam score. Depending on the state of the
 
 <table align="center" width="full">
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0" width="full"><br>Lead</td>
-    <td><img src="https://github.com/user-attachments/assets/f451d160-b0df-49b8-a9b0-7e5f5b60ed9a" width="full"><br>Lost</td>
-    <td><img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca" width="full"><br>Star Pass</td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0" width="full">
+      <br>
+      Lead
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f451d160-b0df-49b8-a9b0-7e5f5b60ed9a" width="full">
+      <br>
+      Lost
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca" width="full">
+      <br>
+      Star Pass
+    </td>
   </tr>
 </table>
 
@@ -36,8 +48,16 @@ NSO Bridge does not currently support lineups so jammer names are not currently 
 
 <table align="center" width="full">
   <tr>
-    <td valign="top" width="50%"><img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0"><br>The lead jammer is underlined. Also note that since the initial pass has been completed, the jam score is displayed as zero.</td>
-    <td valign="top" width="50%"><img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca"><br>The initial pass has not been completed so the jam score is a dash.</td>
+    <td valign="top" width="50%">
+      <img src="https://github.com/user-attachments/assets/65eac5a1-4fbe-477b-a371-d46bf5e313b0">
+      <br>
+      The lead jammer is underlined. Also note that since the initial pass has been completed, the jam score is displayed as zero.
+      </td>
+    <td valign="top" width="50%">
+      <img src="https://github.com/user-attachments/assets/00505368-e5ee-41b5-be4b-2b43871267ca">
+      <br>
+      The initial pass has not been completed so the jam score is a dash.
+    </td>
   </tr>
 </table>
 
@@ -53,9 +73,7 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 <table>
   <tr>
     <td>
-      <div>
-        <img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="75%" />
-      </div>
+      <img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf">
       <br>
       This jam has been called by the lead jammer.
     </td>
