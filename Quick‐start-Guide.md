@@ -42,7 +42,7 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 - **Injury** is displayed when the jam ended early due to an injury on the track. 
 - A dash is shown if it is not known why the jam ended.
 
-<img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="50% />
+<img alt="The Jam Ending Display" src="https://github.com/user-attachments/assets/1e4c1ab3-5d19-4812-81fc-be8cfe0688bf" width="50%" />
 This jam has been called by the lead jammer.
 
 # Operating the Scoreboard
