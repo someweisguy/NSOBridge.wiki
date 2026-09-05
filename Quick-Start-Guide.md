@@ -1,6 +1,6 @@
 # The Scoreboard
 
-The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard contains the minimum required scoreboard information for WFTDA sanctioned games.
+The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard displays the required critical game information in a highly visible manner, as is required by [_The Rules of Flat Track Roller Derby, January 1 2025_](https://static.wftda.com/rules/wftda-rules.pdf).
 
 <table>
   <tr>
