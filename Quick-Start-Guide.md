@@ -12,7 +12,7 @@ The NSO Bridge scoreboard is designed to look very similar to the scoreboard dis
   </tr>
 </table>
 
-The primary differences in the scoreboard display between NSO Bridge and CRG are listed below.
+The primary differences in the scoreboard display between NSO Bridge and CRG are listed in the sections below.
 
 ## Lead Jammer, Lost Lead, and Star Passes
 
