@@ -1,6 +1,8 @@
+_Reading time: 4 minutes_
+
 # The Scoreboard
 
-The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that CRG uses. When NSO Bridge's scoreboard differs from CRG's, the reason is most likely to improve the visual accessibility of the scoreboard and ensure that the NSO Bridge scoreboard is quickly understood at a glance. The NSO Bridge scoreboard displays the required critical game information in a highly visible manner, as is required by [_The Rules of Flat Track Roller Derby, January 1 2025_](https://static.wftda.com/rules/wftda-rules.pdf) by the WFTDA.
+The NSO Bridge scoreboard is designed to look very similar to the scoreboard display that that is used by the popular scoreboard app CRG. NSO Bridge's scoreboard is designed to be easy to learn. To make NSO Bridge as easy to learn as possible, NSO Bridge differs from CRG in a few ways. The NSO Bridge scoreboard displays the required critical game information in a highly visible manner, as is required by [_The Rules of Flat Track Roller Derby, January 1 2025_](https://static.wftda.com/rules/wftda-rules.pdf) by the WFTDA.
 
 <table>
   <tr>
@@ -85,6 +87,8 @@ When a jam has ended, its jam timer is replaced with the reason that jam was end
 An in-depth scoreboard operation guide is coming soon!
 
 # Contributing
+
+Everything in this app was created by a human being. The use of AI in this project is not permitted.
 
 A priority of this project is to include a comprehensive developer guide so that anyone may contribute to its success. If you are interested in contributing and would like to expedite the creation of a developer guide, please create an issue on this repository! 
 
