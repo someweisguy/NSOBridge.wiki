@@ -96,10 +96,10 @@ A priority of this project is to include a comprehensive developer guide so that
 
 Below is a list of features that are currently planned or in-progress.
 
+- Timeout and Official Review editing
 - Time to Derby countdown for pregame and halftime
-- Detailed timeout information and editing
 - Lineup editing and Rosters
-- Undo/Redo history
+- Detailed timeout information and editing
 - Penalty tracking
 - Scorebug for displaying Bout information on livestreams
 - Dark mode
