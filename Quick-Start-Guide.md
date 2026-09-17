@@ -96,7 +96,6 @@ A priority of this project is to include a comprehensive developer guide so that
 
 Below is a list of features that are currently planned or in-progress.
 
-- Timeout and Official Review editing
 - Time to Derby countdown for pregame and halftime
 - Lineup editing and Rosters
 - Detailed timeout information and editing
